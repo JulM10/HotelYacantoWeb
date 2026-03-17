@@ -1,0 +1,22 @@
+{
+  "alta": [
+    { "tipo": "Single", "estandar": "$110.000", "yacanto": "$130.000", "categoria": "habitacion" },
+    { "tipo": "Doble", "estandar": "$130.000", "yacanto": "$165.000", "categoria": "habitacion" },
+    { "tipo": "Triple", "estandar": "$150.000", "yacanto": "$190.000", "categoria": "habitacion" },
+    { "tipo": "Depto. para 3", "estandar": "$165.000", "yacanto": "$205.000", "categoria": "habitacion" },
+    { "tipo": "Depto. para 4", "estandar": "$180.000", "yacanto": "$215.000", "categoria": "habitacion" },
+    { "tipo": "Depto. para 5", "estandar": "$195.000", "yacanto": "$230.000", "categoria": "habitacion" },
+    { "tipo": "Media Pensión", "estandar": "$30.000", "yacanto": "$15.000", "categoria": "opcional" },
+    { "tipo": "Pensión Completa", "estandar": "$56.000", "yacanto": "$28.000", "categoria": "opcional" }
+  ],
+  "baja": [
+    { "tipo": "Single", "estandar": "$70.000", "yacanto": "$85.000", "categoria": "habitacion" },
+    { "tipo": "Doble", "estandar": "$85.000", "yacanto": "$110.000", "categoria": "habitacion" },
+    { "tipo": "Triple", "estandar": "$100.000", "yacanto": "$130.000", "categoria": "habitacion" },
+    { "tipo": "Depto. para 3", "estandar": "$105.000", "yacanto": "$135.000", "categoria": "habitacion" },
+    { "tipo": "Depto. para 4", "estandar": "$120.000", "yacanto": "$150.000", "categoria": "habitacion" },
+    { "tipo": "Depto. para 5", "estandar": "$135.000", "yacanto": "$160.000", "categoria": "habitacion" },
+    { "tipo": "Media Pensión", "estandar": "$30.000", "yacanto": "$15.000", "categoria": "opcional" },
+    { "tipo": "Pensión Completa", "estandar": "$56.000", "yacanto": "$28.000", "categoria": "opcional" }
+  ]
+}

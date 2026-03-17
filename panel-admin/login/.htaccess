@@ -1,0 +1,2 @@
+RewriteEngine On
+RewriteRule ^.*$ https://pruebas.hotelyacanto.com/panel-admin/admin/ [R=301,L]

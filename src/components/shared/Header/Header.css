@@ -1,0 +1,83 @@
+/* Header Navbar fijo */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    background-color: #f5f5f5;
+}
+
+/* menu hamburgesa  */
+.navbar-toggler{
+    border: 1px solid var(--color-background) !important;
+    padding: 0 !important;
+    border-radius: 8px;
+}
+
+.navbar-toggler span{
+    background-color: var(--color-background) !important;
+    border-radius: 8px;
+}
+
+.dropdown-menu {
+    background-color: var(--color-primary) !important;
+    overflow: hidden;
+}
+
+.nav-item.dropdown.show>.nav-link,
+.nav-link.dropdown-toggle[aria-expanded="true"] {
+    color: var(--color-hex) !important;
+}
+
+
+.dropdown-menu li a:hover {
+    background-color: var(--color-background);
+    color: #f1f1f1;
+}
+
+.dropdown-menu li Link {
+    color: var(--color-secondary);
+
+}
+
+.nav-item a {
+    color: var(--color-background);
+    transition: transform 0.3s ease-in-out;
+}
+
+.nav-item a:hover {
+    transform: scale(1.05);
+    color: black
+    /* color viejo color: #fff;*/
+}
+.redireccion-reservas:hover{
+    color: black!important;
+    transform: scale(1.05);
+    text-decoration: underline!important;
+}
+.redireccion-reservas{
+    color: var(--color-background)!important;
+    transition: transform 0.3s ease-in-out;
+}
+
+.Mobile {
+    display: none;
+}
+
+@media (max-width:768px) {
+    .PC {
+        display: none;
+    }
+
+    .Mobile {
+        display: block;
+
+    }
+}
+
+@media (max-width:991px) {
+
+    .navbar-nav{
+        border-top: 1px solid #DFE2E6;
+    }
+    
+}

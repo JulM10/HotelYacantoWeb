@@ -1,0 +1,9 @@
+# 1. Redirección desde panel-admin a panel-admin/admin
+RewriteEngine On
+RewriteCond %{REQUEST_URI} ^/panel-admin/?$
+RewriteRule ^$ /panel-admin/admin/ [R=302,L]
+
+<FilesMatch "\.(json)$">
+  Header set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
+</FilesMatch>
+

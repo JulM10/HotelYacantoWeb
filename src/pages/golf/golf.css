@@ -1,0 +1,18 @@
+.titulo-mapa{
+    color: #82553B;
+    border-bottom: 1px solid #82553B;
+}
+.bg-custom-golf{
+    background-image: url(../../assets/image/golf/imagenes/mapaCompletoBackground.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+#card-golf {
+  border: 1px solid #82553B;
+  background-color: #d5d5d5b2;
+  height: max-content;
+}
+.titulo-card-golf{
+  border-bottom: 1px solid #82553B!important;
+}

@@ -1,0 +1,30 @@
+.banner-reserva {
+  background-image: url('../../../../assets//image//home//servicios/bg-servicios.webp');
+  background-size: cover;
+  background-position: center;
+  min-height: 350px;
+  overflow: hidden;
+}
+
+.banner-reserva .overlay {
+  background: rgba(0, 0, 0, 0.712);
+  z-index: 1;
+}
+
+.banner-reserva .container {
+  z-index: 2;
+}
+
+@media (max-width: 768px) {
+  .banner-reserva {
+    min-height: 280px;
+  }
+
+  .banner-reserva h2 {
+    font-size: 1.8rem;
+  }
+
+  .banner-reserva p {
+    font-size: 1rem;
+  }
+}

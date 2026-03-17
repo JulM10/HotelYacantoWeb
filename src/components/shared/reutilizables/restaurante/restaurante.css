@@ -1,0 +1,15 @@
+.text-shadow {
+  text-shadow: 0 2px 8px #000, 0 0 10px #222;
+}
+.object-fit-cover {
+  object-fit: cover;
+}
+.contener-iframe iframe {
+  width: 800px;
+  border-radius: 8px;
+  display: block;
+  background: #fff;
+  min-height: 450px;
+  max-height: 800px;
+  height: max-content;
+}

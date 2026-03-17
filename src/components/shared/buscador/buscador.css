@@ -1,0 +1,84 @@
+/* buscador.css */
+
+/* Contenedor principal */
+.buscador-container {
+  position: relative;
+  z-index: 2147483647;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+  margin: 0 auto;
+  max-width: 1100px;
+  padding: 1.2rem 1rem;
+}
+
+/* Sticky */
+.sticky-top {
+  position: sticky !important;
+  top: 0;
+  z-index: 2147483647 !important;
+}
+
+/* Inputs de fecha */
+.buscador-date-input,
+input[type="date"].form-control {
+  min-width: 150px;
+  max-width: 200px;
+  margin: 0 auto;
+}
+
+/* Para que los botones de adultos/menores no deformen */
+.max-content {
+  height: 60px !important;
+}
+
+/* Estilo del botón principal (WhatsApp) */
+.boton-yacanto {
+  background-color: #25d366;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  padding: 0.6rem 1rem;
+  transition: all 0.2s ease;
+}
+
+.boton-yacanto:hover {
+  background-color: #1ebe57;
+  transform: scale(1.02);
+}
+
+/* Estilos específicos para mobile */
+@media (max-width: 768px) {
+  .buscador-container {
+    border-radius: 0; /* más simple en mobile */
+    box-shadow: none;
+    padding: 0.8rem;
+    max-width: 100%;
+  }
+
+  /* Inputs a ancho completo */
+  .buscador-date-input,
+  input[type="date"].form-control,
+  select.form-select {
+    min-width: 100%;
+    max-width: 100%;
+  }
+
+  /* Columnas ocupan todo el ancho */
+  .row > [class*="col-"] {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  /* Botones adultos/menores centrados */
+  .d-flex.gap-2 {
+    justify-content: center;
+  }
+
+  /* Botón de WhatsApp ocupa todo el ancho */
+  .boton-yacanto {
+    width: 100%;
+    font-size: 1rem;
+  }
+}

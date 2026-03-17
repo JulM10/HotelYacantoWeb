@@ -1,0 +1,59 @@
+/* filtro.css */
+
+/* Contenedor del filtro */
+.filtro-container {
+  border-radius: 18px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+  background: #fff;
+}
+
+/* Sticky */
+.sticky-top {
+  position: sticky !important;
+  top: 0;
+  z-index: 2147483647 !important;
+}
+
+/* Estilo de selects */
+.form-select {
+  border-radius: 12px;
+}
+
+/* Botones */
+.btn-success {
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.btn-outline-secondary {
+  border-radius: 12px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .filtro-container {
+    border-radius: 0;
+    box-shadow: none;
+    padding: 1rem;
+  }
+
+  /* Inputs full width */
+  .form-select {
+    width: 100%;
+  }
+
+  /* Columnas ocupan todo el ancho */
+  .row > [class*="col-"] {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  /* Botones en bloque */
+  .text-end {
+    text-align: center !important;
+  }
+  .btn {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+}

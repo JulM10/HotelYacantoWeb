@@ -1,0 +1,44 @@
+/* Footer General */
+footer {
+    background-color: var(--color-background);
+    color: white;
+    padding: 1rem;
+}
+
+/* Iconos redes sociales */
+.redesSo i {
+    font-size: 1.5rem;
+    transition: transform 0.3s ease-in-out !important;
+}
+
+.redesSo i:hover {
+    transform: scale(1.15) !important;
+}
+
+.bajadaInfoFooter{
+    max-width: 400px;
+}
+
+@media (max-width:768px) {
+    .mobileS{
+        height:35px !important ;
+    }
+    
+}
+.copyright-circle {
+  display: inline-block;
+  border: 1.5px solid #fff;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  text-align: center;
+  line-height: 16px;
+  font-weight: bold;
+  font-size: 14px;
+  margin-right: 6px;
+}
+
+.powered-by {
+  color: #bbb;
+  font-size: 12px;
+}

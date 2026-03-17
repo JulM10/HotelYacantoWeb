@@ -1,0 +1,52 @@
+.contact-form .form-control:focus {
+  border-color: #00e0d6;
+  box-shadow: 0 0 0 0.2rem rgba(0, 224, 214, 0.25);
+}
+
+.contact-form .form-floating>label {
+  color: #666;
+}
+
+
+
+.bg-contacto {
+  background-color: #d5d5d5;
+}
+
+
+/* Puntos animados para "Enviando..." */
+.dots::after {
+  display: inline-block;
+  width: 1.5em;
+  text-align: left;
+  content: "";
+  animation: dots 1.2s steps(4, end) infinite;
+}
+
+@keyframes dots {
+  0% {
+    content: "";
+  }
+
+  25% {
+    content: ".";
+  }
+
+  50% {
+    content: "..";
+  }
+
+  75% {
+    content: "...";
+  }
+
+  100% {
+    content: "";
+  }
+}
+
+/* Opcional: cursor y opacidad cuando está deshabilitado */
+button[disabled] {
+  opacity: .75;
+  cursor: not-allowed;
+}
