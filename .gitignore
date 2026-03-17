@@ -35,3 +35,6 @@ node_modules/
 .env*.local
 **/.env
 **/.env.*
+# Variables de entorno PHP
+**/.env.php
+.env.php
